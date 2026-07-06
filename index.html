@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panadería Zeña Sanchez</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f5f0;
+}
+
+header{
+    background:#8B4513;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+nav{
+    background:#6b300d;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+}
+
+.productos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.tarjeta{
+    background:white;
+    border-radius:10px;
+    box-shadow:0px 2px 10px gray;
+    overflow:hidden;
+    text-align:center;
+}
+
+.tarjeta img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.tarjeta h3{
+    margin-top:15px;
+    color:#8B4513;
+}
+
+.tarjeta p{
+    padding:10px;
+}
+
+.precio{
+    color:green;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.boton{
+    display:inline-block;
+    background:#25D366;
+    color:white;
+    padding:10px 20px;
+    text-decoration:none;
+    border-radius:5px;
+    margin:15px;
+}
+
+footer{
+    background:#8B4513;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>🍞 Panadería Zeña Sanchez</h1>
+    <p>Panes y postres recién horneados</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#">Productos</a>
+    <a href="#">Nosotros</a>
+    <a href="#">Contacto</a>
+</nav>
+
+<section class="productos">
+
+<div class="tarjeta">
+    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff">
+    <h3>Pan Francés</h3>
+    <p>Pan recién horneado y crujiente.</p>
+    <p class="precio">S/ 0.30</p>
+    <a class="boton" href="https://wa.me/51999999999">
+        Pedir por WhatsApp
+    </a>
+</div>
+
+<div class="tarjeta">
+    <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0">
+    <h3>Torta de Chocolate</h3>
+    <p>Torta esponjosa y deliciosa.</p>
+    <p class="precio">S/ 35.00</p>
+    <a class="boton" href="https://wa.me/51999999999">
+        Pedir por WhatsApp
+    </a>
+</div>
+
+<div class="tarjeta">
+    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a">
+    <h3>Croissant</h3>
+    <p>Preparado con mantequilla.</p>
+    <p class="precio">S/ 3.50</p>
+    <a class="boton" href="https://wa.me/51999999999">
+        Pedir por WhatsApp
+    </a>
+</div>
+
+<div class="tarjeta">
+    <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec">
+    <h3>Empanada Empastaladas</h3>
+    <p>Empanada rellena de pollo.</p>
+    <p class="precio">S/ 4.00</p>
+    <a class="boton" href="https://wa.me/51945238191">
+        Pedir por WhatsApp
+    </a>
+</div>
+
+</section>
+
+<footer>
+    <h3>📍 Panadería Zeña Sanchez</h3>
+    <p>Dirección: Caserio Tucume Viejo</p>
+    <p>📞 945-238-191</p>
+</footer>
+
+</body>
+</html>
